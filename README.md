@@ -68,7 +68,7 @@ cd Backend
 npm install
 npm start # Starts node server.js
 ```
-*(The backend will run on `http://localhost:5000`)*
+*(The backend will run on `http://localhost:5001`)*
 
 **2. Start the Frontend App**
 Open a new terminal window:
